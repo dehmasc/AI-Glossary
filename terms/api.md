@@ -45,3 +45,7 @@ Elas serão essenciais quando estudarmos Python, n8n e agentes de IA.
 - Endpoint
 - Token
 - REST
+
+---
+
+> 📚 **Faz parte do projeto AI Glossary**, desenvolvido durante minha jornada de aprendizado em Inteligência Artificial e Automação.
