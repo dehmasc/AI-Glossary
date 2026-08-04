@@ -47,3 +47,7 @@ Grande parte das automações que construiremos utilizará um LLM.
 - Context Window
 - Fine-tuning
 - Embedding
+
+---
+
+> 📚 **Faz parte do projeto AI Glossary**, desenvolvido durante minha jornada de aprendizado em Inteligência Artificial e Automação.
