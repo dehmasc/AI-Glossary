@@ -68,3 +68,7 @@ Sempre que precisar solicitar uma tarefa para um modelo de IA, como:
 - Prompt Engineering
 - Token
 - Context Window
+
+---
+
+> 📚 **Faz parte do projeto AI Glossary**, desenvolvido durante minha jornada de aprendizado em Inteligência Artificial e Automação.
